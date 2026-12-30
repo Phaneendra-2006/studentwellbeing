@@ -217,11 +217,37 @@ StudentWell is designed for keyboard-friendly use and responsive layouts. It inc
 
 ## Portal showcase
 
-The current prototype uses a calm navy-and-white visual language with service-specific accent colors and a role-based demo entry point.
+The current prototype uses a calm navy-and-white visual language with service-specific accent colors and four role-aware dashboard experiences.
+
+### Demo access
 
 ![StudentWell portal login and demo role selector](docs/screenshots/studentwell-login.png)
 
-_StudentWell demo access screen with Student, Faculty, Administrator, and Alumni role selection._
+_Role selector for Student, Faculty, Administrator, and Alumni demo access._
+
+### Student dashboard
+
+![StudentWell Student dashboard](docs/screenshots/student-dashboard.webp)
+
+_Student workspace with service cards, faculty notes, permissions, complaints, alumni replies, and activity summaries._
+
+### Faculty dashboard
+
+![StudentWell Faculty dashboard](docs/screenshots/faculty-dashboard.webp)
+
+_Faculty role view for sharing resources and managing student support workflows._
+
+### Administrator dashboard
+
+![StudentWell Administrator dashboard](docs/screenshots/administrator-dashboard.webp)
+
+_Administrator role view for reviewing permissions, complaints, notes, and operational activity._
+
+### Alumni dashboard
+
+![StudentWell Alumni dashboard](docs/screenshots/alumni-dashboard.webp)
+
+_Alumni role view for mentoring students and responding to career and placement questions._
 
 ## Design direction
 
