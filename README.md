@@ -215,6 +215,14 @@ StudentWell is designed for keyboard-friendly use and responsive layouts. It inc
 - Responsive sidebar navigation.
 - Mobile layouts for cards, tables, forms, and assistant views.
 
+## Portal showcase
+
+The current prototype uses a calm navy-and-white visual language with service-specific accent colors and a role-based demo entry point.
+
+![StudentWell portal login and demo role selector](docs/screenshots/studentwell-login.png)
+
+_StudentWell demo access screen with Student, Faculty, Administrator, and Alumni role selection._
+
 ## Design direction
 
 The visual language combines a navy university identity with calm blue, violet, emerald, amber, and rose service accents. The interface uses:
